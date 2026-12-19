@@ -13,7 +13,7 @@ cloud drives, network shares, local music, audiobooks, effects and visualisation
 
 ## Download
 
-**[Releases → PragmaticAudio-Disc-v0.1.0.zip](../../releases/latest)** (about 5 MB)
+**[Releases → PragmaticAudio-Disc-v0.1.0.zip](https://github.com/jeromeof/pragmatic-audio-disc/releases)** (about 5 MB)
 
 Needs the Disc's firmware **V2.73 or later** (the version with third-party apps) and a microSD card (FAT32 or exFAT).
 
